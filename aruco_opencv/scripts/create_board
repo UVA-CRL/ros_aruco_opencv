@@ -149,7 +149,7 @@ def main():
         f"Output image size: {args.size:.3f} x {output_y_size:.3f} m - {output_x_pixels} x {output_y_pixels} pixels"
     )
     print(f"Output DPI: {dpi:.3f}")
-    print(f"Inverted: {"TRUE" if args.inverted else "FALSE"}")
+    print(f"Inverted: {'TRUE' if args.inverted else 'FALSE'}")
 
     images = []
     for marker_id in args.id:
